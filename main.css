@@ -1,0 +1,43 @@
+        
+        .body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #1d111e;
+            color: #dcd49a;
+        }
+
+        div.intro {
+            text-align: center;
+            margin-top: 50px;
+        }
+        
+        .content {
+            margin: 20px;
+        }
+
+        #back-to-top {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .a {
+            scroll-behavior: smooth;
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        div.end-of-content {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .fireworks {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+        }
