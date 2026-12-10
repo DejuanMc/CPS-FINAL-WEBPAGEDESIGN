@@ -9,10 +9,77 @@
         div.intro {
             text-align: center;
             margin-top: 50px;
+            margin-bottom: 50px;
+            border: 1px solid #ffd900;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #2b1b34;
         }
         
         .content {
             margin: 20px;
+            text-align: center;
+        }
+
+        .more-content-wrapper {
+            position: relative;
+        }
+
+        .more-content-wrapper .more-content {
+            display: none;
+        }
+
+        .more-content-wrapper:focus-within .more {
+            outline: none;
+        }
+
+        .more-content-wrapper:focus-within .more-content {
+            display: block;
+            .more-content {
+                animation: fadeIn 0.3s ease-in-out;
+            }
+        }
+
+        .more-content-wrapper .more {
+            cursor: pointer;
+            background-color: #ffd900;
+            color: #1d111e;
+            border: none;
+            outline: none;
+            transition: background-color 0.3s, color 0.3s;
+            border-radius: 5px;
+            padding: 5px 10px;
+            margin-top: 10px;
+        }
+
+        .day-1, .day-2, .day-3, .day-4, .day-5, .day-6, .day-7 {
+            border: 1px solid #ffd900;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #341b2d;
+            margin-bottom: 20px;
+        }
+        img {
+            max-width: 50%;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+            border-color: #ffd900;
+            border-style: solid;
+            border-width: 2px;
+        }
+
+        .day-one-sketch {
+            max-width: 50%;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+        }
+
+        .title {
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 10px;
         }
 
         #back-to-top {
@@ -21,7 +88,7 @@
             margin-top: 20px;
         }
 
-        .a {
+        a {
             scroll-behavior: smooth;
             color: #ffffff;
             font-weight: bold;
@@ -40,4 +107,25 @@
             height: 100%;
             pointer-events: none;
             z-index: 9999;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        .more-content-wrapper .more-content {
+            animation: fadeIn 0.3s ease-in-out;
+            animation-fill-mode: forwards;
         }
