@@ -6,6 +6,35 @@
             color: #dcd49a;
         }
 
+        nav {
+            background-color: #2b1b34;
+            padding: 10px;
+            color: #dcd49a;
+        }
+
+        .navbar {
+            background-color: #2b1b34;
+        }
+
+        .navbar-brand {
+            color: #ffd900;
+            font-weight: bold;
+        }
+
+        .navbar-brand:hover {
+            color: #fff9d4;
+        }
+
+        .navbar-nav .nav-link {
+            color: #dcd49a;
+            background-color: #2b1b34;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #ffd900;
+            background-color: #341b2d;
+        }
+
         div.intro {
             text-align: center;
             margin-top: 50px;
@@ -92,6 +121,20 @@
             scroll-behavior: smooth;
             color: #ffffff;
             font-weight: bold;
+        }
+
+        .card {
+            background-color: #361f43;
+            color: #dcd49a;
+            border: 1px solid #ffd900;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .card-body {
+            background-color: #2b1b34;
+            color: #dcd49a;
         }
 
         div.end-of-content {
